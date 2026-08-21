@@ -65,6 +65,7 @@ The plugin configuration allows you to define whitelist/blacklist filtering of c
 | filter-default | DENY_FINAL | The default action that should occur when no filters match the command. Can have values `DENY_FINAL` or `ALLOW_FINAL`. This defaults to `DENY_FINAL` (blocking the suggestion) if it is not understood. | 
 | `kick-early-joins` | true | Whether players joining at server startup before the plugin is fully enabled should be kicked (true/false). *This option is experimental and may be removed if it is not necessary.* |
 | `kick-message` | Please wait a moment for the server to load! | The message players see when kicked by the above setting. |
+| `block-argument-completion-commands` | EssentialsX disclosure-prone commands and aliases | Blocks every argument-completion response for the listed command labels. It does not affect the initial `/<tab>` command list, and `aztectabfilter.bypass` bypasses it. The protected default also applies when this key is absent from an older config; set it explicitly to `[]` to disable this behavior. |
 Note: allows and blocks
 
 **NOTE:** All allow/block filter rules are **final**, meaning they skip all other filtering rules once matched. Suggestions are checked against rules in the order defined by `filter-order` and their first match determines whether they will appear in the list of suggestions or not.

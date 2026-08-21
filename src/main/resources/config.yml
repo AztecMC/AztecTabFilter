@@ -75,6 +75,34 @@ kick-message: Please wait a moment for the server to load!
 block-commands: false
 block-message: You are not allowed to use that command!
 
+#Prevents argument tab completion for commands that may disclose installed plugins or private commands.
+#This does not affect the initial /<tab> command list. Players with aztectabfilter.bypass are exempt.
+#An explicitly empty list disables argument-completion blocking. If this key is missing from an older
+#config, AZTabFilter still applies this default EssentialsX protection.
+block-argument-completion-commands:
+    - help
+    - ehelp
+    - essentials:help
+    - essentials:ehelp
+    - powertool
+    - epowertool
+    - pt
+    - ept
+    - essentials:powertool
+    - essentials:epowertool
+    - essentials:pt
+    - essentials:ept
+    - essentials
+    - eessentials
+    - ess
+    - eess
+    - essversion
+    - essentials:essentials
+    - essentials:eessentials
+    - essentials:ess
+    - essentials:eess
+    - essentials:essversion
+
 # use the following configuration to enable classic behavior:
 #filter-order: [whitelist]
 #filter-default: DENY_FINAL
